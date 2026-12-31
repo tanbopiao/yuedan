@@ -53,3 +53,10 @@ python -m yuedan.cli run --grades '{"内核架构":"B","源码工程":"C+","运�
 
 # yuedan
 Reserved name placeholder
+
+## 评测体系文档
+
+- [统一评测标准（四维六域版）V1](standards/unified-standard-v1.md) —— 主尺：四维六域、A/B/C/D±半档、总档取六域最低档、证据四档制。
+- [智能体平台通用评测指令包 V1](instruction-pack/instruction-pack-v1.md) —— 六阶段十七条指令、四项判分口径、安全前置四条；指令产证据，六域收结论。
+
+> 档位只认实测证据；评分卡空白栏读作「未取得证据」，既不是通过也不是失败。
